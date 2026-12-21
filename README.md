@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repository has moved and is now archived.**
+> Development continues in **[leonsong09/agent-session-closeout](https://github.com/leonsong09/agent-session-closeout)** → [`skills/commit-daily-summary`](https://github.com/leonsong09/agent-session-closeout/tree/main/skills/commit-daily-summary).
+>
+> Install all five closeout skills from the new repository:
+> ```bash
+> git clone https://github.com/leonsong09/agent-session-closeout.git
+> cd agent-session-closeout && ./install.sh
+> ```
+
 # commit-daily-summary
 
 <p align="center">
